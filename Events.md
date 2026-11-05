@@ -44,7 +44,7 @@ Grows when watered.
 | `bloom_state` | `int` | `1` | `1, 2, 3` | `The current growth state.` |
 
 ### [WaterableGrass](scripts/objects/events/waterable/WaterableGrass.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/WaterableGrass.png)
 
 Grows when watered, is solid when not grown.
 
@@ -53,7 +53,7 @@ Grows when watered, is solid when not grown.
 | `color` | `string` | `"pink"` | `"pink", "dark", "darker` | `The grass color.` |
 
 ### [WaterableReeds](scripts/objects/events/waterable/WaterableReeds.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/WaterableReeds.png)
 
 Grows when watered.
 
@@ -84,7 +84,7 @@ Spawns a scissor with the generator's properties as it's own properties every se
 Removes any scissors that enter.
 
 ### [VineCuttable](scripts/objects/events/VineCuttable.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/VineCuttable.png)
 
 Can be climbed on when grown.
 
@@ -95,7 +95,7 @@ Automatically regrows after being cut.
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [KnockoffBar](scripts/objects/events/KnockoffBar.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/KnockoffBar.png)
 
 Knocks Mushrooms and Watering cans off kris' head when walked under.
 
@@ -104,7 +104,7 @@ Knocks Mushrooms and Watering cans off kris' head when walked under.
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [MushroomStool](scripts/objects/events/MushroomStool.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/MushroomStool.png)
 
 Gives mushrooms that stack on top of kris's head
 
@@ -113,7 +113,7 @@ Gives mushrooms that stack on top of kris's head
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [NetskieObject](scripts/objects/events/NetskieObject.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/NetskieObject.png)
 
 Netskies disguised as random objects. (will eat nearby mushrooms)
 
@@ -134,7 +134,7 @@ Spawns a peach every second.
 Removes any peaches that enter.
 
 ### [ToriiGate](scripts/objects/events/ToriiGate.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/ToriiGate.png)
 
 Party members start dashing upon entering.
 
@@ -151,7 +151,7 @@ Spawns water particles when stepped on while dashing.
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [FusumaDoor](scripts/objects/events/FusumaDoor.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/FusumaDoor.png)
 
 Can slide open and closed.
 
@@ -161,21 +161,8 @@ Can also be locked with flags
 |-|-|-|-|-|
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
-### [FusumaWall](scripts/objects/events/FusumaWall.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
-
-Shows the shadow of Characters and certain Events when behind.
-
-| Property | Type | Default | Values | Description |
-|-|-|-|-|-|
-| `yoffset` | `float` | `0` | `any` | `the distance the wall is above the floor.` |
-| `style` | `string` | `"floral"` | `"floral", "burger", "red"` | `The repeating texture.` |
-| `borders` | `boolean` | `true` | `true, false` | `Shows the red border around the edges.` |
-| `hidden` | `boolean` | `false` | `true, false` | `Only renders the shadows.` |
-| `color` | `Color` | `"83503a"` | `any` | `The shadow color.` |
-
 ### [SlidingTerakota](scripts/objects/events/SlidingTerakota.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/SlidingTerakota.png)
 
 Statues of Terakota that can be moved in any direction.
 
@@ -186,7 +173,6 @@ Will fall when entering an ObjectFallArea
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [ObjectFallArea](scripts/objects/events/generators/ObjectFallArea.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
 
 Makes certain objects "fall" when entered.
 
@@ -197,7 +183,7 @@ Makes certain objects "fall" when entered.
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [AquaKnife](scripts/objects/events/AquaKnife.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/AquaKnife.png)
 
 Spinning Knife that hurts when touched. 
 
@@ -206,7 +192,7 @@ Spinning Knife that hurts when touched.
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [BunnyPlant](scripts/objects/events/BunnyPlant.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/BunnyPlant.png)
 
 bnnuy
 
@@ -215,7 +201,7 @@ bnnuy
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [PuzzleBell](scripts/objects/events/PuzzleBell.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/PuzzleBell.png)
 
 does stuff
 
@@ -224,15 +210,24 @@ does stuff
 | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
 
 ### [LeafPile](scripts/objects/events/LeafPile.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/LeafPile.png)
 
 Can be scattered when dashing. 
 
+### [FusumaWall](scripts/objects/events/FusumaWall.lua)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/FusumaWall.png)
+
+Shows the shadow of Characters and certain Events when behind.
+
+| Property | Type | Default | Values | Description |
+|-|-|-|-|-|
+| `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
+
 ### [TallGrass](scripts/objects/events/TallGrass.lua)
-![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/REPLACE.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/TallGrass.png)
 
 Can be pushed by Characters and "Harvested" when dashing.
 
 | Property | Type | Default | Values | Description |
 |-|-|-|-|-|
-| `lit` | `boolean` | `false` | `true, false` | `Shows the lit textures.` |
+| `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE` | `REPLACE.` |
