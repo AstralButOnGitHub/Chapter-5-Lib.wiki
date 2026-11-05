@@ -1,6 +1,5 @@
-# Events
 ### [WateringPedestal](scripts/objects/events/WateringPedestal.lua)
-![alt text](README-Images/WateringPedestal.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/WateringPedestal.png)
 
 Holds a WateringCan.
 
@@ -12,7 +11,7 @@ Holds a WateringCan.
 | `watering_size` | `table(int, int)` | `{1, 1}` | `any` | `The can's watering size.` |
 
 ### [WaterableFlower](scripts/objects/events/waterable/WaterableFlower.lua)
-![alt text](README-Images/WaterableFlower.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/WaterableFlower.png)
 
 Grows when watered.
 
@@ -31,7 +30,7 @@ Behaviour types:
 | `bloom_state` | `int` | `1` | `1, 2, 3` | `The current growth state.` |
 
 ### [WaterableFlowerSmall](scripts/objects/events/waterable/WaterableFlowerSmall.lua)
-![alt text](README-Images/WaterableFlowerSmall.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/WaterableFlowerSmall.png)
 
 Grows when watered.
 
@@ -41,7 +40,7 @@ Grows when watered.
 | `bloom_state` | `int` | `1` | `1, 2, 3` | `The current growth state.` |
 
 ### [WanderingScissors](scripts/objects/events/WanderingScissors.lua)
-![alt text](README-Images/WanderingScissors.png)
+![alt text](https://github.com/AstralButOnGitHub/Chapter-5-Lib/blob/main/README-Images/WanderingScissors.png)
 
 Cuts flowers by turning clockwise until it finds one.
 
